@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>职港 · JobHarbor</title><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"></head>
+<body><aside>
+<div class="brand"><img src="/logo.svg" alt=""><b>职港</b><span>JobHarbor</span></div>
+<small>工作空间</small>
+<nav><button data-page="home" class="active" data-icon="grid">投递看板</button>
+<button data-page="review" data-icon="inbox">待我审核 <em id="count">0</em></button>
+<button data-page="history" data-icon="clock">跟进记录</button>
+<button data-page="profile" data-icon="user">求职档案</button></nav>
+<small>快捷操作</small>
+<button data-action="connect" data-icon="plug">连接浏览器</button>
+<button data-action="export" data-icon="down">导出 Excel</button>
+<div class="spacer"></div><div class="foot"><span class="dot"></span> 本机存储 <span>v1.0</span></div>
+<button data-action="quit" data-icon="exit">退出应用</button>
+</aside>
+<main><header><div><h1 id="title">投递看板</h1><p id="subtitle"></p></div><div class="row"><button data-action="add" data-icon="plus">添加岗位</button><button class="primary" data-action="search" data-icon="arrow">去 BOSS 搜索</button></div></header>
+<section id="content"></section></main>
+<dialog id="modal"></dialog><div role="status" id="toast"></div><script src="/app.js"></script>
+</body></html>
